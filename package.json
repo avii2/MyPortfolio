@@ -1,0 +1,34 @@
+{
+  "name": "anil-kumar-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build && vite build --ssr src/prerender.tsx --outDir .prerender && node .prerender/prerender.js",
+    "preview": "vite preview",
+    "test": "node --disable-warning=ExperimentalWarning --experimental-strip-types --test tests/*.test.ts",
+    "test:e2e": "node --test tests/browser.test.mjs"
+  },
+  "dependencies": {
+    "lucide-react": "0.562.0",
+    "motion": "12.23.24",
+    "react": "19.2.8",
+    "react-dom": "19.2.8"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "4.1.16",
+    "@types/node": "22.17.2",
+    "@types/react": "19.2.7",
+    "@types/react-dom": "19.2.3",
+    "@vitejs/plugin-react": "5.1.2",
+    "axe-core": "4.13.0",
+    "playwright": "1.63.0",
+    "tailwindcss": "4.1.16",
+    "typescript": "5.9.3",
+    "vite": "7.3.1"
+  }
+}
